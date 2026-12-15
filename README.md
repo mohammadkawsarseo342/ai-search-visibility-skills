@@ -35,7 +35,9 @@ This repo is the 10 skills from the Facebook post
 ## How to use
 
 New here? Read `examples/ai-visibility-audit-example.md`
-once to see the full workflow before starting.
+once to see the full workflow before starting. Not sure
+which prompts to test? Start from
+`templates/prompt-list-starter.md`.
 
 ### 1. Copy the business info template
 
@@ -114,9 +116,15 @@ ai-search-visibility-skills/
   LICENSE
   examples/
     ai-visibility-audit-example.md   Full worked example
+    geo-rewrite-example.md           Before/after page rewrite
   templates/
     business.json            Fill in once per client
+    business-example.json    Sample, filled in — copy the format
     ai-visibility-tracker.md Manual prompt-testing sheet
+    prompt-list-starter.md   Starter prompts by business type
+    robots-txt-ai-crawlers.md AI crawler robots.txt choices
+    schema-examples.md       Copy-paste JSON-LD examples
+    entity-checklist.md      NAP consistency checklist
   skills/
     01-ai-visibility-audit/SKILL.md
     02-geo-content-optimizer/SKILL.md
