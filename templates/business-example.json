@@ -1,0 +1,70 @@
+{
+  "business_name": "Example Glow Med Spa",
+  "business_type": "MedicalSpa",
+  "city": "Springfield",
+  "google_business_profile_url": "https://g.page/example-glow-med-spa",
+  "google_review_link": "https://g.page/example-glow-med-spa/review",
+  "hours": {
+    "friday": "9:00 AM - 6:00 PM",
+    "monday": "9:00 AM - 6:00 PM",
+    "saturday": "9:00 AM - 2:00 PM",
+    "sunday": "Closed",
+    "thursday": "9:00 AM - 6:00 PM",
+    "tuesday": "9:00 AM - 6:00 PM",
+    "wednesday": "9:00 AM - 6:00 PM"
+  },
+  "notes": "SAMPLE FILE - every value here is made up to show the format. For a real client, copy templates/business.json and fill it ONLY from the client's website or the client's own words. Leave a field empty if it is not verified. Do not invent prices, hours, services or cities.",
+  "phone": "(555) 014-2200",
+  "primary_category": "Medical spa",
+  "secondary_categories": [
+    "Skin care clinic",
+    "Wellness center"
+  ],
+  "service_areas": [
+    "Springfield",
+    "Chatham",
+    "Rochester",
+    "Sherman"
+  ],
+  "services": [
+    {
+      "description": "Wrinkle relaxer injections for forehead lines, frown lines and crow's feet. Consultation required before first treatment.",
+      "name": "Botox",
+      "price": "from $12 per unit",
+      "url": "https://www.example.com/services/botox"
+    },
+    {
+      "description": "Hyaluronic acid fillers for lips and cheeks. Price confirmed at consultation, not published.",
+      "name": "Dermal Fillers",
+      "price": "",
+      "url": "https://www.example.com/services/dermal-fillers"
+    },
+    {
+      "description": "Provider-supervised weight loss program. Eligibility confirmed at consultation.",
+      "name": "Medical Weight Loss",
+      "price": "",
+      "url": "https://www.example.com/services/medical-weight-loss"
+    },
+    {
+      "description": "Hydration and vitamin IV drips, supervised by the medical team.",
+      "name": "IV Therapy",
+      "price": "from $99",
+      "url": "https://www.example.com/services/iv-therapy"
+    },
+    {
+      "description": "60-minute facial with cleanse, exfoliation, mask and moisturizer.",
+      "name": "Signature Facial",
+      "price": "$129",
+      "url": "https://www.example.com/services/signature-facial"
+    }
+  ],
+  "social_profiles": [
+    "https://www.instagram.com/example.glow.medspa",
+    "https://www.facebook.com/exampleglowmedspa"
+  ],
+  "state": "IL",
+  "street_address": "123 Main Street",
+  "suite": "Suite 200",
+  "website": "https://www.example.com",
+  "zip": "62701"
+}
